@@ -267,6 +267,7 @@ Industry-specific standards, reference models, and bodies of knowledge for domai
 ### Banking
 
 - [BIAN](https://bian.org) - Banking Industry Architecture Network: a reference service landscape.
+- [Card Acquiring Requirements](https://elikalinn.com/resources/acquiring-requirements-library/) - Library of 256 example requirements with acceptance criteria and sources, for Excel and Jira.
 - [ISO 20022](https://www.iso20022.org/) - Universal standard for financial messaging.
 - [Open Banking](https://www.openbanking.org.uk) - Standards and APIs for account access and payments.
 - [SWIFT](https://www.swift.com/standards) - Messaging standards for cross-border financial transactions.
