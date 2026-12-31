@@ -335,6 +335,7 @@ Industry-specific standards, reference models, and bodies of knowledge for domai
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) - Open guide to system design concepts and trade-offs.
 - [Prompt Engineering Guide](https://www.promptingguide.ai) - Techniques like few-shot and chain-of-thought for reliable LLM use.
 - [SQLBolt](https://sqlbolt.com) - Interactive lessons for learning SQL from scratch.
+- [Open Business School](https://github.com/AdamAIliu/ai-business-decisions) - Free English and Chinese course on business decisions with fictional cases and editable Excel workbooks.
 
 <p align="right">(<a href="#contents">↑ back to top ↑</a>)</p>
 
